@@ -115,22 +115,55 @@ if st.button("Optimize Portfolio", type="primary"):
 
             c1, c2, c3, c4 = st.columns(4)
 
+                        c1, c2, c3, c4 = st.columns(4)
+
             c1.metric(
-                "Expected Profit", f"${profit:,.0f}"
+                "Expected Profit",
+                f"${profit:,.0f}",
+                border=True
             )
 
             c2.metric(
-                "Total Investment", f"${cost:,.0f}"
+                "Total Investment",
+                f"${cost:,.0f}",
+                border=True
             )
 
             c3.metric(
-                "Portfolio ROI", f"{roi:.2f}%"
+                "Portfolio ROI",
+                f"{roi:.2f}%",
+                border=True
             )
 
             c4.metric(
-                "Selected Projects", len(portfolio)
+                "Selected Projects",
+                len(portfolio),
+                border=True
+            )
+            st.subheader("Executive Summary")
+
+            st.markdown(
+                f"""
+                The optimized portfolio recommends
+                **{len(portfolio)} investment projects**
+                out of {len(df)} available alternatives.
+
+                - **Expected profit:** ${profit:,.2f}
+                - **Portfolio ROI:** {roi:.2f}%
+                - **Budget utilization:** {cost / budget * 100:.2f}%
+                - **Remaining budget:** ${budget - cost:,.2f}
+                - **Risk utilization:** {risk / risk_limit * 100:.2f}%
+                - **Workforce utilization:** {employees / employee_limit * 100:.2f}%
+
+                The portfolio maximizes expected profit
+                under the specified business constraints.
+                """
             )
 
+            st.progress(
+                float(cost / budget),
+                text="Capital Allocation"
+            )
             st.subheader("Resource Utilization")
 
             utilization = pd.DataFrame({
