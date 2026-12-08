@@ -1,5 +1,6 @@
 # OptiRisk
 
+
 ### Strategic Investment & Resource Optimization System
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -7,7 +8,11 @@
 ![Gurobi](https://img.shields.io/badge/Optimization-Gurobi-red)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+## Live Demo
 
+[Launch OptiRisk Application](https://optirisk-cansu.streamlit.app/)
+
+Explore the interactive investment optimization dashboard and customize business constraints in real time. 
 ## Project Overview
 
 OptiRisk is a data-driven decision support system designed to optimize investment portfolios under financial and operational constraints.
